@@ -1,0 +1,24 @@
+# WisprLocal — zależności Python
+# Instalacja: pip install -r requirements.txt
+
+# OpenAI API (transkrypcja + czyszczenie tekstu)
+openai>=1.30.0
+
+# Nagrywanie audio z mikrofonu
+sounddevice>=0.4.6
+soundfile>=0.12.1
+
+# Globalny skrót klawiszowy + symulacja klawiatury
+pynput>=1.7.6
+
+# Schowek systemowy
+pyperclip>=1.8.2
+
+# Menu bar app na macOS
+rumps>=0.4.0
+
+# Zmienne środowiskowe z pliku .env
+python-dotenv>=1.0.0
+
+# numpy — wymagane przez sounddevice
+numpy>=1.24.0
